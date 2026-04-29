@@ -1,0 +1,54 @@
+# ── Secrets / local config ───────────────────────────────────────────────────
+.env
+*.env
+!.env.example
+credentials/
+*.pem
+*.key
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# ── Generated artifacts ──────────────────────────────────────────────────────
+outputs/
+sample_outputs/*
+!sample_outputs/README.md
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.html
+!references/**/*.html
+
+# ── Databases ────────────────────────────────────────────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS / editor / tooling state ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# ── Node (if a frontend is added later) ──────────────────────────────────────
+node_modules/
+dist/
+build/

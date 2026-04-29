@@ -1,0 +1,49 @@
+=== COMPETITOR INSIGHTS FROM ETSY TOP SELLERS ===
+
+KEY PATTERNS FROM TOP SELLING PROMPT PACKS:
+
+1. VERTICAL NICHE TARGETING (most important)
+- Don't target "everyone" - pick ONE specific audience
+- Best examples: "Small Business Owners", "TikTok Faceless Creators", "Etsy Sellers"
+- The more specific, the better conversion
+
+2. PRODUCT FORMAT THAT SELLS
+- PDF is standard format
+- 100-200 prompts is sweet spot (not too few, not overwhelming)
+- Each prompt needs: the prompt template, a pro tip, usage guidance
+- Include [brackets] for customization
+
+3. WINNING TITLE FORMULAS
+- "[Number] [Specific Audience] AI Prompts | [Benefit] | [Format] | Instant Download"
+- Example: "200 Small Business AI Prompts | Marketing, Sales & Social Media | PDF | Instant Download"
+
+4. DESCRIPTION STRUCTURE THAT CONVERTS
+- Hook line (problem statement)
+- "What's Inside" with emoji bullets and prompt count per category
+- "Perfect For" section with specific job titles
+- "How It Works" numbered steps (simple, 3-5 steps)
+- FAQ section answering: Do I need specific AI? Is it for beginners? Can I use for clients?
+- End with urgency/CTA
+
+5. PRICING INSIGHTS
+- Basic packs (50-100 prompts): $7-15
+- Mid-range (100-200 prompts): $15-25
+- Large bundles (1000+): $25-50
+- Niche/specialized: can charge $20-35 even with fewer prompts
+
+6. WHAT MAKES PROMPTS HIGH QUALITY
+- Each prompt solves ONE specific problem
+- Uses role-playing ("Act as a [expert role]")
+- Has clear [bracket] placeholders for customization
+- Includes example of what good output looks like
+- Has a "Pro Tip" showing how to get better results
+- Focuses on BUSINESS OUTCOMES not abstract concepts
+
+7. TOP PERFORMING NICHES RIGHT NOW
+- Small business marketing and copy
+- TikTok/YouTube Shorts content creation (faceless videos)
+- Etsy seller tools
+- Freelancer/consultant business tools
+- Email marketing sequences
+
+=== END OF COMPETITOR ANALYSIS ===
