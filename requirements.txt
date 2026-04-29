@@ -1,0 +1,30 @@
+# ── Core web service ─────────────────────────────────────────────────────────
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# ── HTTP + scraping ──────────────────────────────────────────────────────────
+requests
+beautifulsoup4
+lxml
+
+# ── Scheduling ───────────────────────────────────────────────────────────────
+apscheduler
+
+# ── LLM ──────────────────────────────────────────────────────────────────────
+anthropic
+
+# ── PDF + cover image generation ─────────────────────────────────────────────
+reportlab
+pillow
+
+# ── Market research signal ──────────────────────────────────────────────────
+pytrends
+
+# ── Optional: Notion product publishing (only needed if NOTION_* env vars set)
+notion-client
+
+# ── Optional: Google Drive upload (only needed if GOOGLE_CREDENTIALS_PATH set)
+google-api-python-client
+google-auth

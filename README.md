@@ -22,7 +22,7 @@ served as a FastAPI app.
 git clone <this repo>
 cd ghost-trader
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt   # if a requirements file is provided
+pip install -r requirements.txt
 
 # 2. Configure
 cp .env.example .env
@@ -98,4 +98,4 @@ immediately — rewriting git history is not enough on a public fork.
 
 ## License
 
-MIT (or your choice — add a `LICENSE` file before publishing).
+MIT License.
